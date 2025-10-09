@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("C# Basic Oppgave 1 Programflyt")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+220043308c7eedbc0741ce6dfe72825e39193ef2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e316d0cbaaa969579feaa539b717fcba6bc14c8c")]
 [assembly: System.Reflection.AssemblyProductAttribute("C# Basic Oppgave 1 Programflyt")]
 [assembly: System.Reflection.AssemblyTitleAttribute("C# Basic Oppgave 1 Programflyt")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -4,8 +4,12 @@ while (true)
 {
     Console.WriteLine("Skriv in temperatur i grader celsius:");
 
-    string temperaturS1 = Console.ReadLine();
-    int temperaturN1 = int.Parse(temperaturS1);
+    string? temperaturS1 = Console.ReadLine();
+    bool success = int.TryParse(temperaturS1, out int temperaturN1);
+    if (success == false)
+    {
+        continue;
+    }
     if (temperaturN1 < -30)
     {
         Console.WriteLine("Du sier det er " + temperaturS1 + " grader celsius. BRRRR. Jeg ville blitt hjemme!");
@@ -14,7 +18,7 @@ while (true)
     {
         Console.WriteLine("Du sier det er " + temperaturS1 + " grader celsius. Det er veldig kaldt!");
     }
-    if (temperaturN1 > -21 & temperaturN1 < -11)
+    if (temperaturN1 > -20 & temperaturN1 < -11)
     {
         Console.WriteLine("Du sier det er " + temperaturS1 + " grader celsius.  Nå er det kaldt!");
     }
