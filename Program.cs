@@ -8,17 +8,17 @@ while (true)
     bool success = int.TryParse(temperaturS1, out int temperaturN1);
     if (success == false)
     {
-        continue;
+        continue; //hopper over
     }
     if (temperaturN1 < -30)
     {
         Console.WriteLine("Du sier det er " + temperaturS1 + " grader celsius. BRRRR. Jeg ville blitt hjemme!");
     }
-    if (temperaturN1 > -31 & temperaturN1 < -21)
+    if (temperaturN1 > -31 & temperaturN1 < -20)
     {
         Console.WriteLine("Du sier det er " + temperaturS1 + " grader celsius. Det er veldig kaldt!");
     }
-    if (temperaturN1 > -20 & temperaturN1 < -11)
+    if (temperaturN1 > -21 & temperaturN1 < -10)
     {
         Console.WriteLine("Du sier det er " + temperaturS1 + " grader celsius.  Nå er det kaldt!");
     }
@@ -48,7 +48,7 @@ while (true)
     }
     if (temperaturN1 > 35)
     {
-        Console.WriteLine("Du sier det er " + temperaturS1 + " grader celsius. Nå er det veldig varmt!");
+        Console.WriteLine("Du sier det er " + temperaturS1 + " grader celsius. Nå er det veldig varmt! Pass på å få i deg nok væske.");
     }
     Console.WriteLine("Go again? (y/n): ");
     string? answer = Console.ReadLine();
