@@ -12,3 +12,4 @@ C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\C# Basic Oppgave 1 Programflyt\ob
 C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\C# Basic Oppgave 1 Programflyt\obj\Debug\net9.0\C# Basic Oppgave 1 Programflyt.pdb
 C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\C# Basic Oppgave 1 Programflyt\obj\Debug\net9.0\C# Basic Oppgave 1 Programflyt.genruntimeconfig.cache
 C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\C# Basic Oppgave 1 Programflyt\obj\Debug\net9.0\ref\C# Basic Oppgave 1 Programflyt.dll
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\C# Basic Oppgave 1 Programflyt\obj\Debug\net9.0\C# Basic Oppgave 1 Programflyt.sourcelink.json
